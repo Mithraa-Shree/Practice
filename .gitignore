@@ -1,0 +1,25 @@
+    # Maven
+    target/
+    pom.xml.tag
+    pom.xml.versions
+    pom.xml.next
+    release.properties
+    dependency-reduced-pom.xml
+    buildNumber.properties
+    .mvn/timing.properties
+    .mvn/wrapper/maven-wrapper.jar
+    .mvn/wrapper/maven-wrapper.properties
+
+    # Eclipse
+    .classpath
+    .project
+    .settings/
+
+    # IntelliJ IDEA
+    .idea/
+    *.iml
+    *.ipr
+    *.iws
+
+    # VS Code
+    .vscode/
